@@ -1,0 +1,9 @@
+/target/
+
+/input/
+/output/
+
+/.idea/
+*.iml
+*.iws
+*.ipr
